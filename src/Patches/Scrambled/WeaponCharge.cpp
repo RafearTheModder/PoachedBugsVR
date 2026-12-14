@@ -66,7 +66,7 @@ namespace Patch
 			{
 				auto chargeData = extraDataList->GetByType<RE::ExtraCharge>();
 				auto charge = chargeData ? chargeData->charge : -1.0F;
-				actor->RestoreActorValue(RE::ACTOR_VALUE_MODIFIERS::kDamage, costActorValue, -(maximumCharge - charge));
+				actor->RestoreActorValue(costActorValue, -(maximumCharge - charge));
 			}
 		}
 
