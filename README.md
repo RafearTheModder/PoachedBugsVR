@@ -39,8 +39,8 @@ Tweaks (disabled by default, unless otherwise specified):
 	* Add the environment variable `VCPKG_ROOT` with the value as the path to the folder containing vcpkg
 * [Visual Studio Community 2022](https://visualstudio.microsoft.com/)
 	* Desktop development with C++
-* [CommonLibVR](https://github.com/RafearTheModder/CommonLibVR/tree/vr)
-	* You need to build from the RafearTheModder/vr branch
+* [CommonLibVR](http://github.com/RafearTheModder/CommonLibVR/tree/ng-pre-gpl)
+	* You need to build from the RafearTheModder/ng-pre-gpl branch
 	* Either: 
 		* use the git submodules approach to pull this into `extern/CommonLibVR` using the command `git submodule update --init --recursive`
 		* or add the path to a copy of the repo as an environment variable `CommonLibVRPath`
