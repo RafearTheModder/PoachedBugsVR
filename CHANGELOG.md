@@ -1,3 +1,11 @@
+# [0.7.0](https://github.com/RafearTheModder/PoachedBugsVR/compare/release/v0.6.0...release/v0.7.0) (2026-12-17)
+
+
+### Features
+
+* add multiplePickpocketAttempts tweak (equivalkent to Scramblked Bugs "Already Caught Pickpocketing" patch) ([fc7d42c](https://github.com/RafearTheModder/PoachedBugsVR/commit/fc7d42c08be4ceebd85999e78c02f001c1e9ede4))
+* port the Scrambled Bugs VendorRespawnFix ([b272730](https://github.com/RafearTheModder/PoachedBugsVR/commit/b2727303272c23b58129c9ba331947d137e42530))
+
 # [0.6.0](https://github.com/RafearTheModder/PoachedBugsVR/compare/release/v0.5.0...release/v0.6.0) (2025-11-26)
 
 
