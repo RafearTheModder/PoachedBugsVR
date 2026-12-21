@@ -1,3 +1,10 @@
+## [0.7.1](https://github.com/RafearTheModder/PoachedBugsVR/compare/release/v0.7.0...release/v0.7.1) (2026-12-21)
+
+
+### Bug Fixes
+
+* address CTD conditions introduced by CommonLib branch change ([34724a9](https://github.com/RafearTheModder/PoachedBugsVR/commit/34724a91b3b0bb1748d52544a7f478b7028f4ca7))
+
 # [0.7.0](https://github.com/RafearTheModder/PoachedBugsVR/compare/release/v0.6.0...release/v0.7.0) (2026-12-17)
 
 
