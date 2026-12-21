@@ -61,11 +61,7 @@
       "hidden": true,
       "binaryDir": "${sourceDir}/buildvr",
       "cacheVariables": {
-        "BUILD_SKYRIMVR": true,
-        "ENABLE_SKYRIM_VR": true,
-        "ENABLE_SKYRIM_SE": false,
-        "ENABLE_SKYRIM_AE": false,
-        "BUILD_TESTS": false
+        "BUILD_SKYRIMVR": true
       }
     },
     {

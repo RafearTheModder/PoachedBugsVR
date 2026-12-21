@@ -82,7 +82,6 @@ macro(find_commonlib_path)
 	endif()
 endmacro()
 
-set(CommonLibTarget "CommonLibSSE::CommonLibSSE")
 if(BUILD_SKYRIMVR)
 	add_compile_definitions(SKYRIMVR)
 	set(CommonLibName "CommonLibVR")
@@ -231,7 +230,7 @@ target_include_directories(
 target_link_libraries(
 	${PROJECT_NAME}
 	PRIVATE
-		${CommonLibTarget}
+		${CommonLibName}::${CommonLibName}
 )
 
 target_precompile_headers(

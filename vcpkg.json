@@ -3,19 +3,12 @@
   "version-string": "0.0.1",
   "description": "Assorted bugfixes and adjustments for Skyrim VR with an emphasis on porting patches the modding community has uncovered in SE/AE",
   "homepage": "N/A",
-  "license": "null",
+  "license": "MIT",
   "dependencies": [
     "boost-atomic",
     "boost-stl-interfaces",
     "rsm-binary-io",
     "clib-util",
-    {
-      "name": "spdlog",
-      "features": [
-        "wchar"
-      ]
-    },
-    "rapidcsv",
-    "directxtk"
+    "spdlog"
   ]
 }
